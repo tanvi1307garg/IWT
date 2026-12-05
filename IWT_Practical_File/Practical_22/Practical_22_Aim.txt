@@ -1,0 +1,24 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Semester 1
+Submitted by: Tanvi | Roll No.: 2610990006
+Submitted to: Dr. Abhishek Khanna, Chitkara University, Punjab
+
+EXPERIMENT NO. 22: Deploying a Static Website on GitHub Pages
+======================================================================
+
+AIM
+Deploy a tested and optimized static website on GitHub Pages. Create and configure the repository, upload the required website files.
+
+DETAILS / EXPLANATION
+Steps: (1) build the static site (index.html + style.css + images/), (2) create a Git repository and commit, (3) push to a GitHub repository, (4) in GitHub: Repository > Settings > Pages > Source: main branch (root) > Save, (5) the live site appears at https://<username>.github.io/college-site/. Practical_22.html is the site's index.html; style.css and the Git commands (git_commands.txt) are in this folder. Note: in the repository the page should be named index.html.
+
+FILES IN THIS FOLDER
+  - Practical_22.html
+  - style.css
+  - git_commands.txt
+  - Practical_22_Aim.txt (this file)
+
+HOW TO RUN
+Open Practical_22.html in a web browser (or use VS Code Live Server,
+e.g. http://localhost:5500/Practical_22/Practical_22.html).
+Output screenshots for this experiment are in the PDF in the root folder.

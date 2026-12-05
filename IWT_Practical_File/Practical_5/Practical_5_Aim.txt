@@ -1,0 +1,22 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Semester 1
+Submitted by: Tanvi | Roll No.: 2610990006
+Submitted to: Dr. Abhishek Khanna, Chitkara University, Punjab
+
+EXPERIMENT NO. 5: College Event Page with Images, Audio and Video
+======================================================================
+
+AIM
+Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+DETAILS / EXPLANATION
+Uses <img> (src, alt, width, height, title), <audio controls> and <video controls poster> with <source> elements and fallback text. Media files used: images/event.jpg, images/poster.jpg, media/anthem.mp3, media/event.webm (placeholder media files are supplied; replace with your own if required).
+
+FILES IN THIS FOLDER
+  - Practical_5.html
+  - Practical_5_Aim.txt (this file)
+
+HOW TO RUN
+Open Practical_5.html in a web browser (or use VS Code Live Server,
+e.g. http://localhost:5500/Practical_5/Practical_5.html).
+Output screenshots for this experiment are in the PDF in the root folder.

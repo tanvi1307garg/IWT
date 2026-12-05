@@ -1,0 +1,9 @@
+# ===== Git commands =====
+git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/<username>/college-site.git
+git push -u origin main
+# GitHub: Repository > Settings > Pages > Source: main branch (root) > Save
+# Live site: https://<username>.github.io/college-site/

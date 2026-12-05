@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <title>Types of CSS</title>
+ <!-- 3. External CSS -->
+ <link rel="stylesheet" href="css/style.css">
+ <!-- 2. Internal CSS -->
+ <style>
+ h2 { color: #c0392b; font-family: Georgia, serif; }
+ .note { background: #fdebd0; padding: 10px; width: 60%; }
+ #big { font-size: 2em; letter-spacing: 2px; }
+ </style>
+</head>
+<body>
+ <!-- 1. Inline CSS -->
+ <h1 style="color: navy; text-align: center;">CSS Demonstration</h1>
+ <h2>Internal CSS: element selector</h2>
+ <p class="note">Class selector (.note): colour #fdebd0, width 60%,
+ padding in px.</p>
+ <p id="big">ID selector (#big) with em units</p>
+ <p class="ext">External CSS: font size 18px, line height 1.8,
+ uppercase, underline and text shadow.</p>
+ <p style="font-weight: bold; text-decoration: underline;">
+ Inline: bold + underline</p>
+</body>
+</html>

@@ -1,0 +1,22 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Semester 1
+Submitted by: Tanvi | Roll No.: 2610990006
+Submitted to: Dr. Abhishek Khanna, Chitkara University, Punjab
+
+EXPERIMENT NO. 7: Registration Form with HTML5 Validation
+======================================================================
+
+AIM
+Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+DETAILS / EXPLANATION
+Validation attributes: required, minlength/maxlength, pattern (regex), min/max, and input types email, tel, number, password, date and url. CSS pseudo-classes :valid and :invalid with :placeholder-shown give green/red borders as visual feedback.
+
+FILES IN THIS FOLDER
+  - Practical_7.html
+  - Practical_7_Aim.txt (this file)
+
+HOW TO RUN
+Open Practical_7.html in a web browser (or use VS Code Live Server,
+e.g. http://localhost:5500/Practical_7/Practical_7.html).
+Output screenshots for this experiment are in the PDF in the root folder.

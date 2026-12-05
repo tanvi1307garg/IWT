@@ -1,0 +1,22 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Semester 1
+Submitted by: Tanvi | Roll No.: 2610990006
+Submitted to: Dr. Abhishek Khanna, Chitkara University, Punjab
+
+EXPERIMENT NO. 3: Department Webpage using Semantic HTML5 Elements
+======================================================================
+
+AIM
+Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+
+DETAILS / EXPLANATION
+Semantic elements describe the meaning of each part of the page: header (banner), nav (links), section (main content), article (independent items), aside (side content) and footer. Flexbox is used to place the section and aside side by side.
+
+FILES IN THIS FOLDER
+  - Practical_3.html
+  - Practical_3_Aim.txt (this file)
+
+HOW TO RUN
+Open Practical_3.html in a web browser (or use VS Code Live Server,
+e.g. http://localhost:5500/Practical_3/Practical_3.html).
+Output screenshots for this experiment are in the PDF in the root folder.

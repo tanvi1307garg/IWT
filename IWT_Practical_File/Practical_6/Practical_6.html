@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <title>Student Registration</title>
+ <style>
+ body { font-family: Arial; margin: 20px; }
+ form { width: 460px; border: 1px solid #888; padding: 15px; }
+ label { display: inline-block; width: 130px; }
+ p { margin: 9px 0; }
+ </style>
+</head>
+<body>
+ <h2>Student Registration Portal</h2>
+ <form action="#" method="post">
+ <p><label>Full Name:</label><input type="text" name="name"></p>
+ <p><label>Email:</label><input type="text" name="email"></p>
+ <p><label>Password:</label><input type="password" name="pass"></p>
+ <p><label>Gender:</label>
+ <input type="radio" name="g" value="M"> Male
+ <input type="radio" name="g" value="F"> Female</p>
+ <p><label>Hobbies:</label>
+ <input type="checkbox"> Music
+ <input type="checkbox"> Sports
+ <input type="checkbox"> Coding</p>
+ <p><label>Course:</label>
+ <select name="course">
+ <option>B.E. (CSE)</option>
+ <option>B.E. (ECE)</option>
+ <option>B.Tech (IT)</option>
+ </select></p>
+ <p><label>Address:</label>
+ <textarea rows="3" cols="28"></textarea></p>
+ <p><button type="submit">Register</button>
+ <button type="reset">Reset</button>
+ <input type="button" value="Cancel"></p>
+ </form>
+</body>
+</html>

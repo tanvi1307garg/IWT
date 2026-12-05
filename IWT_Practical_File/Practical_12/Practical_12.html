@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <title>Student Profile - Selectors</title>
+ <style>
+ body { font-family: Arial; color: #333; margin: 20px; } /* inherited */
+ p { color: green; } /* element: (0,0,1) */
+ .info { color: blue; } /* class: (0,1,0) */
+ #name { color: red; font-size: 24px; } /* ID: (1,0,0) */
+ a[target="_blank"] { color: purple; } /* attribute selector */
+ p.info.bold { font-weight: bold; } /* combined selectors */
+ div p span { background: yellow; } /* descendant selector */
+ ul > li { list-style: square; } /* child selector */
+ h2, h3 { border-bottom: 2px solid #999; } /* group selector */
+ * { box-sizing: border-box; } /* universal selector */
+ .card { border: 2px solid #1a3c6e; padding: 12px; width: 420px;
+ font-style: italic; } /* children inherit style */
+ </style>
+</head>
+<body>
+ <div class="card">
+ <h2>Student Profile</h2>
+ <p id="name" class="info">Name: Aman Sharma (ID beats class)</p>
+ <p class="info bold">Class beats element; bold from combined.</p>
+ <p>Plain paragraph: element selector, <span>span highlighted</span>.</p>
+ <h3>Subjects</h3>
+ <ul><li>Web Technologies</li><li>Programming in C</li></ul>
+ <p>Link: <a href="https://www.chitkara.edu.in" target="_blank">College
+ site</a> (attribute selector)</p>
+ <p style="color: orange;">Inline style wins over ID (1,0,0,0).</p>
+ <p>Text inherits colour and italic style from <b>.card</b>.</p>
+ </div>
+</body>
+</html>

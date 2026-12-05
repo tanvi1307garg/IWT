@@ -1,0 +1,22 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Semester 1
+Submitted by: Tanvi | Roll No.: 2610990006
+Submitted to: Dr. Abhishek Khanna, Chitkara University, Punjab
+
+EXPERIMENT NO. 8: Course Webpage with Meta Tags, Favicon and SEO
+======================================================================
+
+AIM
+Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+DETAILS / EXPLANATION
+SEO elements: descriptive <title>, meta description, keywords, author, robots, viewport, charset, a favicon via <link rel="icon">, semantic header/main/article/footer, a logical heading hierarchy and alt text on images.
+
+FILES IN THIS FOLDER
+  - Practical_8.html
+  - Practical_8_Aim.txt (this file)
+
+HOW TO RUN
+Open Practical_8.html in a web browser (or use VS Code Live Server,
+e.g. http://localhost:5500/Practical_8/Practical_8.html).
+Output screenshots for this experiment are in the PDF in the root folder.

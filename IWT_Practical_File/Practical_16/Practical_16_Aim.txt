@@ -1,0 +1,22 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Semester 1
+Submitted by: Tanvi | Roll No.: 2610990006
+Submitted to: Dr. Abhishek Khanna, Chitkara University, Punjab
+
+EXPERIMENT NO. 16: Pseudo-classes and Pseudo-elements
+======================================================================
+
+AIM
+Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo-elements ::before and ::after to insert decorative or functional content without modifying HTML.
+
+DETAILS / EXPLANATION
+Pseudo-classes: :hover, :visited, :focus, :first-child, :last-child, :nth-child(even). Pseudo-elements: ::first-letter, ::first-line, ::selection, ::before and ::after (used to add a NEW badge, quotation marks and a red * for required fields).
+
+FILES IN THIS FOLDER
+  - Practical_16.html
+  - Practical_16_Aim.txt (this file)
+
+HOW TO RUN
+Open Practical_16.html in a web browser (or use VS Code Live Server,
+e.g. http://localhost:5500/Practical_16/Practical_16.html).
+Output screenshots for this experiment are in the PDF in the root folder.

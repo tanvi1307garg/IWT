@@ -1,0 +1,22 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Semester 1
+Submitted by: Tanvi | Roll No.: 2610990006
+Submitted to: Dr. Abhishek Khanna, Chitkara University, Punjab
+
+EXPERIMENT NO. 20: Debugging HTML/CSS Errors using Developer Tools
+======================================================================
+
+AIM
+A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors. Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code.
+
+DETAILS / EXPLANATION
+The file is the CORRECTED page. Errors were found with the browser DevTools (Elements, Console, Network and Styles panels) and the W3C validators. Each correction is marked in the code with a 'FIX n' comment: doctype, lang attribute, charset, removal of a missing stylesheet link, colour -> color, 'lefts' -> left, missing ';' and '}', unclosed header/anchor/paragraph tags, wrong link (index.htm -> index.html) and image path. The Before/After screenshots are in the PDF.
+
+FILES IN THIS FOLDER
+  - Practical_20.html
+  - Practical_20_Aim.txt (this file)
+
+HOW TO RUN
+Open Practical_20.html in a web browser (or use VS Code Live Server,
+e.g. http://localhost:5500/Practical_20/Practical_20.html).
+Output screenshots for this experiment are in the PDF in the root folder.

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <title>Registration with Validation</title>
+ <style>
+ body { font-family: Arial; margin: 20px; }
+ form { width: 480px; border: 1px solid #888; padding: 15px; }
+ label { display: inline-block; width: 130px; }
+ p { margin: 9px 0; }
+ input:valid:not(:placeholder-shown) { border: 2px solid green; }
+ input:invalid:not(:placeholder-shown) { border: 2px solid red; }
+ </style>
+</head>
+<body>
+ <h2>Student Registration (HTML5 Validation)</h2>
+ <form action="#" method="post">
+ <p><label>Name:</label>
+ <input type="text" name="name" placeholder="Min 3 letters" required
+ minlength="3" maxlength="30" pattern="[A-Za-z ]+"></p>
+ <p><label>Email:</label>
+ <input type="email" name="email" placeholder="abc@mail.com"
+ required></p>
+ <p><label>Mobile:</label>
+ <input type="tel" name="mobile" placeholder="10 digits"
+ pattern="[6-9][0-9]{9}" required></p>
+ <p><label>Age:</label>
+ <input type="number" name="age" placeholder="17 to 30"
+ min="17" max="30" required></p>
+ <p><label>Password:</label>
+ <input type="password" name="pw" placeholder="Min 8 characters"
+ minlength="8" required></p>
+ <p><label>Date of Birth:</label>
+ <input type="date" name="dob" min="1996-01-01" max="2009-12-31"
+ required></p>
+ <p><label>Website:</label>
+ <input type="url" name="site" placeholder="https://..."></p>
+ <p><button type="submit">Submit</button></p>
+ </form>
+</body>
+</html>

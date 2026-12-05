@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>Food Menu - Flexbox</title>
+ <style>
+ * { box-sizing: border-box; }
+ body { font-family: Arial; margin: 0; background: #fff8f0; }
+ header { background: #b9442d; color: #fff; padding: 14px 24px;
+ display: flex; justify-content: space-between;
+ align-items: center; }
+ header ul { display: flex; gap: 20px; list-style: none; margin: 0; }
+ .menu { display: flex; flex-direction: row; flex-wrap: wrap;
+ justify-content: center; gap: 20px; padding: 20px; }
+ .item { flex: 1 1 250px; max-width: 300px; background: #fff;
+ border-radius: 8px; overflow: hidden;
+ box-shadow: 0 2px 6px #bbb; }
+ .item img { width: 100%; display: block; }
+ .info { display: flex; justify-content: space-between;
+ align-items: center; padding: 10px 14px; }
+ .info h3 { margin: 0; }
+ .info span { color: #b9442d; font-weight: bold; }
+ </style>
+</head>
+<body>
+ <header><h2>Campus Cafe</h2>
+ <ul><li>Menu</li><li>Offers</li><li>Contact</li></ul></header>
+ <div class="menu">
+ <div class="item"><img src="images/paneer.jpg" alt="Paneer">
+ <div class="info"><h3>Paneer Tikka</h3><span>Rs. 180</span></div></div>
+ <div class="item"><img src="images/pizza.jpg" alt="Pizza">
+ <div class="info"><h3>Veg Pizza</h3><span>Rs. 220</span></div></div>
+ <div class="item"><img src="images/burger.jpg" alt="Burger">
+ <div class="info"><h3>Burger</h3><span>Rs. 120</span></div></div>
+ <div class="item"><img src="images/pasta.jpg" alt="Pasta">
+ <div class="info"><h3>White Pasta</h3><span>Rs. 160</span></div></div>
+ <div class="item"><img src="images/noodles.jpg" alt="Noodles">
+ <div class="info"><h3>Noodles</h3><span>Rs. 140</span></div></div>
+ <div class="item"><img src="images/coffee.jpg" alt="Coffee">
+ <div class="info"><h3>Cold Coffee</h3><span>Rs. 90</span></div></div>
+ </div>
+</body>
+</html>

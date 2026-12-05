@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <title>Client-Server Demo</title>
+ <style>
+ body { font-family: Arial; margin: 30px; background: #f4f6f8; }
+ h1 { color: #1a4f8b; }
+ pre { background: #fff; padding: 12px; border: 1px solid #999; }
+ button { padding: 8px 16px; font-size: 16px; }
+ </style>
+</head>
+<body>
+ <h1>Client-Server: HTTP Request and Response</h1>
+ <p>The browser (client) sends a GET request to the web server and
+ displays the response it receives.</p>
+ <button onclick="send()">Send GET Request</button>
+ <pre id="out">Click the button to send a request...</pre>
+ <script>
+ async function send() {
+ const t0 = performance.now();
+ const res = await fetch("data.json");
+ const body = await res.text();
+ let s = "REQUEST : GET " + res.url + "\n";
+ s += "STATUS : " + res.status + " " + res.statusText + "\n";
+ for (const [k, v] of res.headers) {
+ s += "HEADER : " + k + ": " + v + "\n";
+ }
+ s += "TIME : " + (performance.now() - t0).toFixed(1) + " ms\n";
+ s += "BODY : " + body;
+ document.getElementById("out").textContent = s;
+ }
+ </script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>Tech Fest - Optimized Page</title>
+ <style>
+ * { box-sizing: border-box; }
+ body { font-family: Arial, sans-serif; margin: 0; }
+ header { background: #7a1e50; color: #fff; padding: 16px;
+ text-align: center; }
+ .hero img { width: 100%; height: auto; display: block; }
+ .gallery { display: grid; gap: 12px; padding: 14px;
+ grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+ .gallery img { width: 100%; height: auto; border-radius: 6px; }
+ video { width: 100%; max-width: 640px; display: block; margin: auto; }
+ @media (max-width: 600px) { header h1 { font-size: 1.3rem; } }
+ </style>
+</head>
+<body>
+ <header><h1>Annual Tech Fest 2026</h1></header>
+ <!-- Optimised: compressed JPEG instead of the 1.1 MB PNG original,
+ width/height set to avoid layout shift, srcset for small screens -->
+ <div class="hero">
+ <img src="images/campus.jpg" width="1600" height="900"
+ srcset="images/event.jpg 800w, images/campus.jpg 1600w"
+ sizes="100vw" alt="Campus during Tech Fest">
+ </div>
+ <!-- Lazy loading: images below the fold load only when needed -->
+ <div class="gallery">
+ <img src="images/paneer.jpg" width="480" height="320" loading="lazy"
+ alt="Food court">
+ <img src="images/laptop.jpg" width="480" height="320" loading="lazy"
+ alt="Coding contest">
+ <img src="images/phone.jpg" width="480" height="320" loading="lazy"
+ alt="App expo">
+ </div>
+ <!-- preload="none": video data is downloaded only after clicking play -->
+ <video controls preload="none" poster="images/poster.jpg">
+ <source src="media/event.webm" type="video/webm">
+ </video>
+</body>
+</html>

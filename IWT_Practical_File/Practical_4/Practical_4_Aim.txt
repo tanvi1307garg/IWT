@@ -1,0 +1,22 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Semester 1
+Submitted by: Tanvi | Roll No.: 2610990006
+Submitted to: Dr. Abhishek Khanna, Chitkara University, Punjab
+
+EXPERIMENT NO. 4: Course Information Page: Lists, Tables and Links
+======================================================================
+
+AIM
+Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+DETAILS / EXPLANATION
+Demonstrates ul, ol (including type="a"), nested lists, a table with th/td and colspan, in-page navigation links using id and href="#id", a back-to-top link and an external link.
+
+FILES IN THIS FOLDER
+  - Practical_4.html
+  - Practical_4_Aim.txt (this file)
+
+HOW TO RUN
+Open Practical_4.html in a web browser (or use VS Code Live Server,
+e.g. http://localhost:5500/Practical_4/Practical_4.html).
+Output screenshots for this experiment are in the PDF in the root folder.

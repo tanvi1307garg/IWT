@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>Tech Club | Chitkara University</title>
+ <link rel="stylesheet"
+ href="https://unpkg.com/bootstrap@5/dist/css/bootstrap.min.css">
+ <style>
+ .hero { background: linear-gradient(120deg, #1a3c6e, #2a7de1);
+ color: #fff; padding: 60px 0; }
+ .card:hover { transform: translateY(-8px); transition: .3s; }
+ </style>
+</head>
+<body>
+ <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+ <div class="container">
+ <a class="navbar-brand" href="#">Tech Club</a>
+ <button class="navbar-toggler" data-bs-toggle="collapse"
+ data-bs-target="#nv">
+ <span class="navbar-toggler-icon"></span></button>
+ <div id="nv" class="collapse navbar-collapse">
+ <div class="navbar-nav ms-auto">
+ <a class="nav-link" href="#events">Events</a>
+ <a class="nav-link" href="#join">Join</a></div></div>
+ </div></nav>
+ <section class="hero text-center">
+ <h1 class="display-5 fw-bold">Build. Learn. Share.</h1>
+ <p class="lead">The official technology club of the CSE department</p>
+ <a href="#join" class="btn btn-warning btn-lg">Join Now</a>
+ </section>
+ <section id="events" class="container my-5">
+ <h2 class="text-center mb-4">Upcoming Events</h2><div class="row g-4">
+ <div class="col-12 col-md-4"><div class="card h-100 shadow-sm">
+ <img src="images/event.jpg" class="card-img-top" alt="Tech Fest">
+ <div class="card-body"><h5>Tech Fest</h5>15 Dec</div></div></div>
+ <div class="col-12 col-md-4"><div class="card h-100 shadow-sm">
+ <img src="images/laptop.jpg" class="card-img-top" alt="Hackathon">
+ <div class="card-body"><h5>Hackathon</h5>24 hrs</div></div></div>
+ <div class="col-12 col-md-4"><div class="card h-100 shadow-sm">
+ <img src="images/phone.jpg" class="card-img-top" alt="Workshop">
+ <div class="card-body"><h5>Workshop</h5>Bootstrap</div></div></div>
+ </div></section>
+ <section id="join" class="bg-light py-5"><div class="container col-md-5">
+ <h2 class="text-center">Join the Club</h2>
+ <form class="d-grid gap-2">
+ <input class="form-control" placeholder="Name" required>
+ <input type="email" class="form-control" placeholder="Email" required>
+ <button class="btn btn-primary">Register</button></form></div>
+ </section>
+ <footer class="bg-dark text-white text-center py-3">&copy; 2026</footer>
+ <script src="https://unpkg.com/bootstrap@5/dist/js/bootstrap.bundle.min.js"
+ ></script>
+</body>
+</html>

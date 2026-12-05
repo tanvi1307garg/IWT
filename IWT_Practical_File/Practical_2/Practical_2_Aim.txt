@@ -1,0 +1,22 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Semester 1
+Submitted by: Tanvi | Roll No.: 2610990006
+Submitted to: Dr. Abhishek Khanna, Chitkara University, Punjab
+
+EXPERIMENT NO. 2: Basic HTML5 Personal Profile Webpage
+======================================================================
+
+AIM
+Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+DETAILS / EXPLANATION
+Uses the HTML5 skeleton (doctype, html, head, body), headings h1-h6, paragraphs, line breaks, text-formatting tags (b, i, u, mark, strong, del, ins, sub, sup, small), an HTML comment, a horizontal rule, a mailto link, an external link (target=_blank) and an in-page link.
+
+FILES IN THIS FOLDER
+  - Practical_2.html
+  - Practical_2_Aim.txt (this file)
+
+HOW TO RUN
+Open Practical_2.html in a web browser (or use VS Code Live Server,
+e.g. http://localhost:5500/Practical_2/Practical_2.html).
+Output screenshots for this experiment are in the PDF in the root folder.

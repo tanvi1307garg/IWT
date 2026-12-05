@@ -1,0 +1,22 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Semester 1
+Submitted by: Tanvi | Roll No.: 2610990006
+Submitted to: Dr. Abhishek Khanna, Chitkara University, Punjab
+
+EXPERIMENT NO. 12: CSS Selectors, Specificity and Inheritance
+======================================================================
+
+AIM
+Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance.
+
+DETAILS / EXPLANATION
+Specificity order: inline style > ID (1,0,0) > class/attribute/pseudo-class (0,1,0) > element (0,0,1). Also shows the universal, group, descendant and child selectors, and inheritance of colour and font-style from the .card parent.
+
+FILES IN THIS FOLDER
+  - Practical_12.html
+  - Practical_12_Aim.txt (this file)
+
+HOW TO RUN
+Open Practical_12.html in a web browser (or use VS Code Live Server,
+e.g. http://localhost:5500/Practical_12/Practical_12.html).
+Output screenshots for this experiment are in the PDF in the root folder.

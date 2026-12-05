@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <title>Product Cards - Box Model</title>
+ <style>
+ body { font-family: Arial; background: #eef1f5; margin: 20px; }
+ h2 { text-align: center; }
+ .box { display: flex; justify-content: center; gap: 30px; }
+ .card {
+ width: 220px;
+ height: 330px;
+ margin: 10px;
+ padding: 15px;
+ border: 3px solid #1a3c6e;
+ border-radius: 10px;
+ background-color: #ffffff;
+ text-align: center;
+ }
+ .content-box { box-sizing: content-box; } /* total width = 220+30+6 */
+ .border-box { box-sizing: border-box; } /* total width = 220 */
+ .card img { width: 100%; height: 120px; }
+ .price { color: #c0392b; font-size: 20px; margin: 6px 0; }
+ .tag { background: #fdebd0; padding: 6px; font-size: 13px; }
+ </style>
+</head>
+<body>
+ <h2>Product Cards (Box Model)</h2>
+ <div class="box">
+ <div class="card content-box">
+ <img src="images/laptop.jpg" alt="Laptop">
+ <h3>Laptop</h3><p class="price">Rs. 55,000</p>
+ <p class="tag">box-sizing: content-box<br>Rendered width 256px</p>
+ </div>
+ <div class="card border-box">
+ <img src="images/phone.jpg" alt="Phone">
+ <h3>Smartphone</h3><p class="price">Rs. 22,000</p>
+ <p class="tag">box-sizing: border-box<br>Rendered width 220px</p>
+ </div>
+ <div class="card border-box">
+ <img src="images/watch.jpg" alt="Watch">
+ <h3>Smart Watch</h3><p class="price">Rs. 6,500</p>
+ <p class="tag">box-sizing: border-box<br>Rendered width 220px</p>
+ </div>
+ </div>
+</body>
+</html>

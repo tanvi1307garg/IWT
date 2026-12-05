@@ -1,0 +1,22 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Semester 1
+Submitted by: Tanvi | Roll No.: 2610990006
+Submitted to: Dr. Abhishek Khanna, Chitkara University, Punjab
+
+EXPERIMENT NO. 18: Web Page Layout using Bootstrap Grid and Utilities
+======================================================================
+
+AIM
+Develop a Web Page Layout using Bootstrap Grid System and Utility Classes.
+
+DETAILS / EXPLANATION
+Bootstrap 5 12-column grid with responsive breakpoints (col-12, col-md-3/9, col-sm-6, col-lg-4), container, row, gutters (g-3) and utilities (bg-*, text-*, p-*, m-*, d-flex, justify-content-between, rounded, shadow, badge). Requires an internet connection (Bootstrap is loaded from a CDN).
+
+FILES IN THIS FOLDER
+  - Practical_18.html
+  - Practical_18_Aim.txt (this file)
+
+HOW TO RUN
+Open Practical_18.html in a web browser (or use VS Code Live Server,
+e.g. http://localhost:5500/Practical_18/Practical_18.html).
+Output screenshots for this experiment are in the PDF in the root folder.

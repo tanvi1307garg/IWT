@@ -1,0 +1,22 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Semester 1
+Submitted by: Tanvi | Roll No.: 2610990006
+Submitted to: Dr. Abhishek Khanna, Chitkara University, Punjab
+
+EXPERIMENT NO. 17: CSS Transforms, Transitions and Animations
+======================================================================
+
+AIM
+Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+
+DETAILS / EXPLANATION
+transform (translate, scale, rotate, skew), transition (smooth change on hover) and @keyframes animation (bounce and spin, repeating with animation-iteration-count: infinite). Hover over the cards and the button to see the effects.
+
+FILES IN THIS FOLDER
+  - Practical_17.html
+  - Practical_17_Aim.txt (this file)
+
+HOW TO RUN
+Open Practical_17.html in a web browser (or use VS Code Live Server,
+e.g. http://localhost:5500/Practical_17/Practical_17.html).
+Output screenshots for this experiment are in the PDF in the root folder.

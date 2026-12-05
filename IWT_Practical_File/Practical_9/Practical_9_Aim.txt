@@ -1,0 +1,22 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Semester 1
+Submitted by: Tanvi | Roll No.: 2610990006
+Submitted to: Dr. Abhishek Khanna, Chitkara University, Punjab
+
+EXPERIMENT NO. 9: Student Portal Webpage with UI/UX Principles
+======================================================================
+
+AIM
+Create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages. Apply basic UI/UX principles to ensure that the interface is intuitive, consistent, and easy to navigate.
+
+DETAILS / EXPLANATION
+UI/UX principles applied: consistent colours and button style, clear navigation bar with hover feedback, card-style content sections, adequate spacing, and immediate user feedback (a thank-you message shown by JavaScript after form submission).
+
+FILES IN THIS FOLDER
+  - Practical_9.html
+  - Practical_9_Aim.txt (this file)
+
+HOW TO RUN
+Open Practical_9.html in a web browser (or use VS Code Live Server,
+e.g. http://localhost:5500/Practical_9/Practical_9.html).
+Output screenshots for this experiment are in the PDF in the root folder.

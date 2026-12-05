@@ -1,0 +1,25 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Semester 1
+Submitted by: Tanvi | Roll No.: 2610990006
+Submitted to: Dr. Abhishek Khanna, Chitkara University, Punjab
+
+EXPERIMENT NO. 1: Client-Server Architecture and HTTP Requests/Responses
+======================================================================
+
+AIM
+Explain Client-Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+DETAILS / EXPLANATION
+In client-server architecture, the client (web browser) sends an HTTP request to a web server. The server processes the request and returns an HTTP response containing a status code, headers and the requested content, which the browser then displays. The program sends a GET request (fetch) for data.json and shows the status, headers, time taken and body.
+Note: fetch() needs a web server (e.g. Live Server or `python -m http.server 5500`); it will not work via file://.
+Command-line view: curl -v http://localhost:5500/data.json
+
+FILES IN THIS FOLDER
+  - Practical_1.html
+  - data.json
+  - Practical_1_Aim.txt (this file)
+
+HOW TO RUN
+Open Practical_1.html in a web browser (or use VS Code Live Server,
+e.g. http://localhost:5500/Practical_1/Practical_1.html).
+Output screenshots for this experiment are in the PDF in the root folder.

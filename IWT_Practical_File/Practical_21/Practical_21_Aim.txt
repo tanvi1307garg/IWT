@@ -1,0 +1,23 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Semester 1
+Submitted by: Tanvi | Roll No.: 2610990006
+Submitted to: Dr. Abhishek Khanna, Chitkara University, Punjab
+
+EXPERIMENT NO. 21: Cross-Browser Testing and Performance Optimisation
+======================================================================
+
+AIM
+A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+
+DETAILS / EXPLANATION
+Optimisations applied: compressed JPEG instead of a 1.2 MB PNG (112 KB after), width/height attributes to avoid layout shift, srcset/sizes for responsive images, loading="lazy" for below-the-fold images, preload="none" for video, a poster image, fluid images (width:100%, height:auto) and a responsive auto-fit grid. Tested on different browsers (Chrome, Firefox, Edge) and screen sizes (360px, 640px, 1000px) using DevTools device mode.
+Image size check: du -h images/campus_original.png images/campus.jpg
+
+FILES IN THIS FOLDER
+  - Practical_21.html
+  - Practical_21_Aim.txt (this file)
+
+HOW TO RUN
+Open Practical_21.html in a web browser (or use VS Code Live Server,
+e.g. http://localhost:5500/Practical_21/Practical_21.html).
+Output screenshots for this experiment are in the PDF in the root folder.

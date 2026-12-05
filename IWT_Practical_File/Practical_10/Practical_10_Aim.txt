@@ -1,0 +1,22 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Semester 1
+Submitted by: Tanvi | Roll No.: 2610990006
+Submitted to: Dr. Abhishek Khanna, Chitkara University, Punjab
+
+EXPERIMENT NO. 10: Accessible College/Student Webpage
+======================================================================
+
+AIM
+Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+
+DETAILS / EXPLANATION
+Accessibility features: skip-to-content link (visible on keyboard focus), visible focus outlines, <label for> bound to inputs, alt text, aria-label on nav, aria-describedby for hint text, autocomplete, readable font size and good colour contrast. Test by pressing the Tab key.
+
+FILES IN THIS FOLDER
+  - Practical_10.html
+  - Practical_10_Aim.txt (this file)
+
+HOW TO RUN
+Open Practical_10.html in a web browser (or use VS Code Live Server,
+e.g. http://localhost:5500/Practical_10/Practical_10.html).
+Output screenshots for this experiment are in the PDF in the root folder.

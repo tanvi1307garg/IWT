@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <title>Student Portal</title>
+ <style>
+ body { font-family: Arial; margin: 0; background: #f2f5f9; }
+ nav { background: #1a3c6e; padding: 12px 20px; }
+ nav a { color: #fff; margin-right: 22px; text-decoration: none; }
+ nav a:hover { text-decoration: underline; }
+ .box { background: #fff; margin: 18px; padding: 16px;
+ border-radius: 6px; box-shadow: 0 1px 4px #aaa; }
+ .btn { background: #2a7de1; color: #fff; border: 0;
+ padding: 9px 18px; border-radius: 4px; cursor: pointer; }
+ input, textarea { width: 95%; padding: 7px; margin: 5px 0; }
+ #msg { color: #1b7a2f; font-weight: bold; margin-top: 8px; }
+ </style>
+</head>
+<body>
+ <nav><a href="#">Home</a><a href="#">Courses</a>
+ <a href="#">Results</a><a href="#feedback">Feedback</a></nav>
+ <div class="box"><h2>Welcome, Student</h2>
+ <p>View courses, attendance and results in one place.</p>
+ <button class="btn">View Courses</button></div>
+ <div class="box" id="feedback"><h2>Send Feedback</h2>
+ <form onsubmit="return done()">
+ <input type="text" id="n" placeholder="Your name" required>
+ <textarea rows="3" placeholder="Your feedback" required></textarea>
+ <button class="btn" type="submit">Submit</button>
+ </form>
+ <div id="msg"></div></div>
+ <script>
+ function done() {
+ var n = document.getElementById("n").value;
+ document.getElementById("msg").textContent =
+ "Thank you, " + n + "! Your feedback has been submitted.";
+ return false;
+ }
+ </script>
+</body>
+</html>

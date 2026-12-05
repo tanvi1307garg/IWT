@@ -1,0 +1,22 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Semester 1
+Submitted by: Tanvi | Roll No.: 2610990006
+Submitted to: Dr. Abhishek Khanna, Chitkara University, Punjab
+
+EXPERIMENT NO. 19: Student Portal Interface using Bootstrap Components
+======================================================================
+
+AIM
+Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+DETAILS / EXPLANATION
+Bootstrap components: navbar with collapse toggler (hamburger menu on small screens), card with image, form-control/form-select/form-label, button variants (btn-primary, btn-outline-primary, btn-secondary, btn-danger) and the grid. Requires an internet connection (CDN).
+
+FILES IN THIS FOLDER
+  - Practical_19.html
+  - Practical_19_Aim.txt (this file)
+
+HOW TO RUN
+Open Practical_19.html in a web browser (or use VS Code Live Server,
+e.g. http://localhost:5500/Practical_19/Practical_19.html).
+Output screenshots for this experiment are in the PDF in the root folder.

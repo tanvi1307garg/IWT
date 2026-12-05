@@ -1,0 +1,22 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Semester 1
+Submitted by: Tanvi | Roll No.: 2610990006
+Submitted to: Dr. Abhishek Khanna, Chitkara University, Punjab
+
+EXPERIMENT NO. 24: Mini Project: Complete Responsive Website
+======================================================================
+
+AIM
+Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+DETAILS / EXPLANATION
+Mini project: 'Tech Club' website for the CSE department. Integrates HTML5 semantic sections, custom CSS (gradient hero, hover card transform/transition), Bootstrap navbar/grid/cards/forms, responsive design tested at desktop (880px) and mobile (340px), form validation (required, type=email), and can be deployed on GitHub Pages as in Practical 22. Requires an internet connection (Bootstrap CDN).
+
+FILES IN THIS FOLDER
+  - Practical_24.html
+  - Practical_24_Aim.txt (this file)
+
+HOW TO RUN
+Open Practical_24.html in a web browser (or use VS Code Live Server,
+e.g. http://localhost:5500/Practical_24/Practical_24.html).
+Output screenshots for this experiment are in the PDF in the root folder.

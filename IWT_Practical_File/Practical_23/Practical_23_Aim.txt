@@ -1,0 +1,29 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Semester 1
+Submitted by: Tanvi | Roll No.: 2610990006
+Submitted to: Dr. Abhishek Khanna, Chitkara University, Punjab
+
+EXPERIMENT NO. 23: Website Maintenance: Links, Validation, Responsiveness
+======================================================================
+
+AIM
+Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+
+DETAILS / EXPLANATION
+Maintenance tasks: update content and the 'Last updated' date, run check_links.py to find broken links (it reported contactus.html and images/campus.jpeg as BROKEN), fix them (contact.html, campus.jpg) and re-run until 0 are broken, validate with the W3C HTML/CSS validators, and test at 900px and 375px widths.
+Run the checker:  python3 check_links.py Practical_23.html
+(courses.html, contact.html and style.css are small supporting files included in this folder so that all links resolve.)
+
+FILES IN THIS FOLDER
+  - Practical_23.html
+  - check_links.py
+  - style.css
+  - index.html
+  - courses.html
+  - contact.html
+  - Practical_23_Aim.txt (this file)
+
+HOW TO RUN
+Open Practical_23.html in a web browser (or use VS Code Live Server,
+e.g. http://localhost:5500/Practical_23/Practical_23.html).
+Output screenshots for this experiment are in the PDF in the root folder.

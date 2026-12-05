@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <title>Accessible Student Portal</title>
+ <style>
+ body { font-family: Arial; font-size: 18px; margin: 20px; }
+ .skip { position: absolute; left: -999px; }
+ .skip:focus { left: 10px; top: 5px; background: #ff0; padding: 5px; }
+ a:focus, input:focus, select:focus, button:focus {
+ outline: 3px solid #d35400; outline-offset: 2px; }
+ nav a { color: #003a8c; margin-right: 15px; }
+ label { display: block; margin-top: 10px; font-weight: bold; }
+ input, select { padding: 6px; font-size: 16px; width: 300px; }
+ button { margin-top: 12px; padding: 8px 18px; font-size: 16px; }
+ </style>
+</head>
+<body>
+ <a class="skip" href="#main">Skip to main content</a>
+ <header><h1>Student Portal</h1></header>
+ <nav aria-label="Main navigation">
+ <a href="#main">Home</a><a href="#main">Courses</a>
+ <a href="#main">Contact</a>
+ </nav>
+ <main id="main">
+ <h2>Update Contact Details</h2>
+ <img src="images/student.jpg" width="110" alt="Profile picture of
+ the student">
+ <form>
+ <label for="nm">Full name</label>
+ <input id="nm" type="text" autocomplete="name" required>
+ <label for="em">Email address</label>
+ <input id="em" type="email" aria-describedby="h1" required>
+ <span id="h1">We will send results to this address.</span>
+ <label for="sem">Semester</label>
+ <select id="sem"><option>1st</option><option>2nd</option></select>
+ <br><button type="submit">Save details</button>
+ </form>
+ </main>
+</body>
+</html>

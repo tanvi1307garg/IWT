@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Daily News - Responsive</title>
+ <style>
+ * { box-sizing: border-box; }
+ body { font-family: Arial; margin: 0; font-size: 1rem; }
+ header { background: #222; color: #fff; padding: 2vh 4vw; }
+ header h1 { font-size: 6vw; margin: 0; } /* viewport unit */
+ .grid { display: grid; gap: 1.2em; padding: 4vw;
+ grid-template-columns: 1fr; } /* mobile: 1 column */
+ .news { background: #f1f1f1; padding: 1em;
+ border-top: 4px solid #c0392b; }
+ .news h2 { font-size: 1.2em; margin-top: 0; }
+ .banner { height: 18vh; background: #34495e; color: #fff;
+ display: flex; align-items: center; justify-content: center; }
+ @media (min-width: 600px) { /* tablet: 2 columns */
+ .grid { grid-template-columns: repeat(2, 1fr); }
+ header h1 { font-size: 4vw; }
+ }
+ @media (min-width: 992px) { /* desktop: 3 columns */
+ .grid { grid-template-columns: repeat(3, 1fr); }
+ header h1 { font-size: 2.2rem; }
+ .banner { background: #1a5276; }
+ }
+ </style>
+</head>
+<body>
+ <header><h1>Daily News Portal</h1></header>
+ <div class="banner"><h3>Breaking: Tech Fest begins tomorrow</h3></div>
+ <div class="grid">
+ <div class="news"><h2>Campus</h2><p>New labs open for students.</p></div>
+ <div class="news"><h2>Sports</h2><p>Cricket team wins final.</p></div>
+ <div class="news"><h2>Tech</h2><p>AI workshop this Friday.</p></div>
+ <div class="news"><h2>Events</h2><p>Hackathon is open.</p></div>
+ <div class="news"><h2>Exams</h2><p>Date sheet is now published.</p></div>
+ <div class="news"><h2>Jobs</h2><p>Placement drive next week.</p></div>
+ </div>
+</body>
+</html>

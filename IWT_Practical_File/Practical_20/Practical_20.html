@@ -1,0 +1,38 @@
+<!DOCTYPE html> <!-- FIX 1: doctype -->
+<html lang="en"> <!-- FIX 2: lang added -->
+<head>
+<meta charset="UTF-8"> <!-- FIX 3: charset -->
+<title>College Website</title>
+<style> /* FIX 4: removed missing css/styles.css link */
+ body { font-family: Arial; margin: 0; }
+ header { background: #1a3c6e; color: white; padding: 15px;
+ text-align: center; }
+ nav { background: #dce6f5; padding: 10px; }
+ nav a { margin-right: 15px; text-decoration: none; }
+ .content { display: flex; gap: 20px; padding: 20px; }
+ .main { width: 60%; background: #f6f6f6; padding: 15px; }
+ .side { width: 30%; background: #fff3cd; padding: 15px;
+ color: red; } /* FIX 5: colour -> color */
+ img { width: 250px; float: left; margin: 10px; } /* FIX 6: lefts */
+ footer { background: #333; color: #fff; text-align: center;
+ padding: 10px; } /* FIX 7: missing ; } */
+</style>
+</head>
+<body>
+<header><h1>Chitkara College</h1></header> <!-- FIX 8: </header> -->
+<nav>
+ <a href="index.html">Home</a> <!-- FIX 9: index.htm -->
+ <a href="courses.html">Courses</a> <!-- FIX 10: </a> closed -->
+ <a href="#contact">Contact</a>
+</nav>
+<div class="content">
+ <div class="main">
+ <h2>Welcome</h2>
+ <p>Admissions open for 2026.</p> <!-- FIX 11: </p> -->
+ <img src="images/campus.jpg" alt="College campus"> <!-- FIX 12 -->
+ </div>
+ <div class="side"><h3>Notice</h3><p>Fest on 15 December</p></div>
+</div>
+<footer id="contact"><p>Contact: info@college.edu</p></footer>
+</body>
+</html>

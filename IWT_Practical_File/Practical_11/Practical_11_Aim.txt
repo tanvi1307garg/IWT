@@ -1,0 +1,23 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Semester 1
+Submitted by: Tanvi | Roll No.: 2610990006
+Submitted to: Dr. Abhishek Khanna, Chitkara University, Punjab
+
+EXPERIMENT NO. 11: Inline, Internal and External CSS
+======================================================================
+
+AIM
+Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+DETAILS / EXPLANATION
+Inline CSS uses the style attribute, internal CSS uses a <style> block in the head, and external CSS is linked from css/style.css. Covers element, class and ID selectors, colour codes, px/%/em units, font-family, text-transform, text-shadow and line-height.
+
+FILES IN THIS FOLDER
+  - Practical_11.html
+  - css/style.css
+  - Practical_11_Aim.txt (this file)
+
+HOW TO RUN
+Open Practical_11.html in a web browser (or use VS Code Live Server,
+e.g. http://localhost:5500/Practical_11/Practical_11.html).
+Output screenshots for this experiment are in the PDF in the root folder.

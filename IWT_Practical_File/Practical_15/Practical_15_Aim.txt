@@ -1,0 +1,22 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Semester 1
+Submitted by: Tanvi | Roll No.: 2610990006
+Submitted to: Dr. Abhishek Khanna, Chitkara University, Punjab
+
+EXPERIMENT NO. 15: Responsive News Webpage using Media Queries
+======================================================================
+
+AIM
+A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+DETAILS / EXPLANATION
+Mobile-first design: 1 column by default, 2 columns from 600px (tablet) and 3 columns from 992px (desktop) using CSS Grid and @media (min-width). Uses vw/vh viewport units, rem/em relative units and the viewport meta tag.
+
+FILES IN THIS FOLDER
+  - Practical_15.html
+  - Practical_15_Aim.txt (this file)
+
+HOW TO RUN
+Open Practical_15.html in a web browser (or use VS Code Live Server,
+e.g. http://localhost:5500/Practical_15/Practical_15.html).
+Output screenshots for this experiment are in the PDF in the root folder.

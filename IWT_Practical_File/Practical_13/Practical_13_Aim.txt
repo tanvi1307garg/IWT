@@ -1,0 +1,22 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Semester 1
+Submitted by: Tanvi | Roll No.: 2610990006
+Submitted to: Dr. Abhishek Khanna, Chitkara University, Punjab
+
+EXPERIMENT NO. 13: Product Card Layout using the Box Model
+======================================================================
+
+AIM
+Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+DETAILS / EXPLANATION
+Box model = content + padding + border + margin. With box-sizing: content-box the rendered width is 220 + 30 (padding) + 6 (border) = 256px; with border-box it stays 220px. The first card uses content-box and the other two border-box to compare.
+
+FILES IN THIS FOLDER
+  - Practical_13.html
+  - Practical_13_Aim.txt (this file)
+
+HOW TO RUN
+Open Practical_13.html in a web browser (or use VS Code Live Server,
+e.g. http://localhost:5500/Practical_13/Practical_13.html).
+Output screenshots for this experiment are in the PDF in the root folder.

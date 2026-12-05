@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <title>Pseudo-classes and Pseudo-elements</title>
+ <style>
+ body { font-family: Arial; margin: 25px; }
+ a { color: #1a5276; }
+ a:hover { color: #c0392b; background: #fdebd0; } /* pseudo-class */
+ a:visited { color: purple; }
+ button:hover { background: #1a5276; color: #fff; }
+ input:focus { outline: 3px solid orange; background: #fffbe6; }
+ li:first-child { font-weight: bold; }
+ li:last-child { color: green; }
+ tr:nth-child(even) { background: #eaf2f8; }
+ td, th { padding: 6px 14px; border: 1px solid #999; }
+ table { border-collapse: collapse; }
+ .intro::first-letter { font-size: 2.4em; color: #c0392b; } /* element */
+ .intro::first-line { font-variant: small-caps; }
+ ::selection { background: #f9e79f; }
+ .req::after { content: " *"; color: red; } /* ::after */
+ .new::before { content: "NEW"; background: #c0392b; color: #fff;
+ padding: 2px 6px; margin-right: 8px; font-size: 12px; }
+ .quote::before { content: "\201C"; font-size: 1.5em; }
+ .quote::after { content: "\201D"; font-size: 1.5em; }
+ </style>
+</head>
+<body>
+ <h2>Pseudo-classes and Pseudo-elements</h2>
+ <p>Hover the link: <a href="#">Chitkara University</a>
+ <button>Hover me</button></p>
+ <p class="intro">Text with first letter and first line styled using
+ pseudo-elements, so the HTML does not change at all.</p>
+ <ul><li>First item</li><li>Middle item</li><li>Last item</li></ul>
+ <p class="new">Notice: Result declared</p>
+ <p class="quote">Education is the key to success</p>
+ <label class="req">Name</label> <input type="text" value="Focused field">
+ <table><tr><th>Subject</th><th>Marks</th></tr>
+ <tr><td>IWT</td><td>92</td></tr><tr><td>C</td><td>88</td></tr>
+ <tr><td>Maths</td><td>85</td></tr></table>
+</body>
+</html>
